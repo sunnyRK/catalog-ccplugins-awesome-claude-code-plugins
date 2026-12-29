@@ -201,6 +201,7 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 
 ### Audio & Media
 - [bibigpt-skill](https://github.com/JimmyLv/bibigpt-skill) - AI-powered video, audio & podcast summarization
+- [Link in Seconds](https://github.com/sunnyRK/linkinseconds-mcp/tree/main/claude-plugin) - Share a recording from Claude as a listening link or group media files in one album.
 
 ### Design UX
 - [brand-guardian](./plugins/brand-guardian)
